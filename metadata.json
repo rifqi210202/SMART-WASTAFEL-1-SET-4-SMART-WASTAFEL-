@@ -1,0 +1,6 @@
+{
+  "name": "Wastafel 3D GLB Studio",
+  "description": "Studio model 3D interaktif set meja 3 wastafel, cermin lebar, dan kran sensor otomatis air panas & dingin siap ekspor format GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
